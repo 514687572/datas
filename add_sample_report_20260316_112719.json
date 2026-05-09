@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-03-16 11:27:19",
+  "test_type": "add_sample",
+  "config": {
+    "base_url": "https://XXXX.cn",
+    "concurrency": 800,
+    "count": 50000,
+    "batch_count": 500,
+    "stagger_max": 0.1,
+    "retry_on_dup": 3
+  },
+  "metrics": {
+    "total_requests": 50000,
+    "success_count": 49999,
+    "fail_count": 1,
+    "success_rate": 100.0,
+    "error_rate": 0.0,
+    "retry_count": 35,
+    "duration_seconds": 499.77,
+    "throughput_tps": 100.04,
+    "latency_min": 0.205,
+    "latency_max": 16.5096,
+    "latency_avg": 7.5107,
+    "latency_median": 7.7642,
+    "latency_stdev": 1.3013,
+    "latency_p50": 7.7642,
+    "latency_p75": 7.9236,
+    "latency_p90": 8.1046,
+    "latency_p95": 8.2844,
+    "latency_p99": 8.8229,
+    "max_active_threads": 800,
+    "error_types": {
+      "TIMEOUT": 1
+    }
+  },
+  "errors": [
+    "HTTPSConnectionPool(host='https://XXXX.cn', port=443): Read timed out. (read timeout=60)"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-03-11 19:58:40",
+  "test_type": "push_batch",
+  "config": {
+    "base_url": "https://XXXX.cn",
+    "concurrency": 5,
+    "batch_count": 5,
+    "lab_id": 221,
+    "lab_name": "实验端",
+    "total_samples": 15,
+    "min_samples": 1
+  },
+  "metrics": {
+    "total_requests": 5,
+    "success_count": 5,
+    "fail_count": 0,
+    "success_rate": 100.0,
+    "error_rate": 0.0,
+    "duration_seconds": 0.42,
+    "throughput_tps": 11.93,
+    "latency_min": 0.354,
+    "latency_max": 0.3984,
+    "latency_avg": 0.3754,
+    "latency_median": 0.374,
+    "latency_stdev": 0.0158,
+    "latency_p50": 0.374,
+    "latency_p75": 0.378,
+    "latency_p90": 0.3902,
+    "latency_p95": 0.3943,
+    "latency_p99": 0.3976,
+    "error_types": {},
+    "max_active_threads": 5
+  },
+  "errors": [],
+  "pushed_batch_ids": [
+    485534,
+    485537,
+    485535,
+    485536,
+    485533
+  ]
+}

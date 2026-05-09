@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-03-16 11:17:19",
+  "test_type": "add_sample",
+  "config": {
+    "base_url": "https://XXXX.cn",
+    "concurrency": 800,
+    "count": 10000,
+    "batch_count": 500,
+    "stagger_max": 0.1,
+    "retry_on_dup": 3
+  },
+  "metrics": {
+    "total_requests": 10000,
+    "success_count": 9107,
+    "fail_count": 893,
+    "success_rate": 91.07,
+    "error_rate": 8.93,
+    "retry_count": 8,
+    "duration_seconds": 147.8,
+    "throughput_tps": 61.62,
+    "latency_min": 0.1612,
+    "latency_max": 20.7706,
+    "latency_avg": 3.5527,
+    "latency_median": 3.4941,
+    "latency_stdev": 2.7802,
+    "latency_p50": 3.4941,
+    "latency_p75": 3.6566,
+    "latency_p90": 4.1536,
+    "latency_p95": 6.42,
+    "latency_p99": 17.1647,
+    "max_active_threads": 800,
+    "error_types": {
+      "CONNECTION": 171,
+      "TIMEOUT": 722
+    }
+  },
+  "errors": [
+    "('Connection aborted.', FileNotFoundError(2, 'No such file or directory'))",
+    "('Connection aborted.', FileNotFoundError(2, 'No such file or directory'))",
+    "('Connection aborted.', FileNotFoundError(2, 'No such file or directory'))",
+    "('Connection aborted.', FileNotFoundError(2, 'No such file or directory'))",
+    "('Connection aborted.', FileNotFoundError(2, 'No such file or directory'))",
+    "('Connection aborted.', FileNotFoundError(2, 'No such file or directory'))",
+    "('Connection aborted.', FileNotFoundError(2, 'No such file or directory'))",
+    "('Connection aborted.', FileNotFoundError(2, 'No such file or directory'))",
+    "('Connection aborted.', FileNotFoundError(2, 'No such file or directory'))",
+    "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+    "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+    "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+    "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+    "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+    "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+    "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+    "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+    "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+    "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
+    "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
+  ]
+}

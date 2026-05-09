@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-03-12 21:26:04",
+  "test_type": "add_sample",
+  "config": {
+    "base_url": "https://XXXX.cn",
+    "concurrency": 800,
+    "count": 10000,
+    "batch_count": 500,
+    "stagger_max": 0.1,
+    "retry_on_dup": 3
+  },
+  "metrics": {
+    "total_requests": 10000,
+    "success_count": 10000,
+    "fail_count": 0,
+    "success_rate": 100.0,
+    "error_rate": 0.0,
+    "retry_count": 10,
+    "duration_seconds": 109.63,
+    "throughput_tps": 91.22,
+    "latency_min": 0.2166,
+    "latency_max": 26.0252,
+    "latency_avg": 6.5943,
+    "latency_median": 7.7827,
+    "latency_stdev": 2.3755,
+    "latency_p50": 7.7827,
+    "latency_p75": 8.1219,
+    "latency_p90": 8.3088,
+    "latency_p95": 8.3907,
+    "latency_p99": 10.5871,
+    "max_active_threads": 800,
+    "error_types": {}
+  },
+  "errors": []
+}

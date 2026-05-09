@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-03-11 20:22:14",
+  "test_type": "tct_detection_suite",
+  "config": {
+    "base_url": "https://XXXX.cn",
+    "concurrency_levels": [
+      200,
+      300,
+      500,
+      800
+    ],
+    "count_per_level": 1000,
+    "use_mock_data": true
+  },
+  "scenarios": [
+    {
+      "concurrency": 200,
+      "count": 1000,
+      "metrics": {
+        "total_requests": 1000,
+        "success_count": 1000,
+        "fail_count": 0,
+        "success_rate": 100.0,
+        "error_rate": 0.0,
+        "duration_seconds": 6.82,
+        "throughput_tps": 146.56,
+        "latency_min": 0.0551,
+        "latency_max": 1.0205,
+        "latency_avg": 0.2987,
+        "latency_median": 0.2663,
+        "latency_stdev": 0.1577,
+        "latency_p50": 0.2663,
+        "latency_p75": 0.3708,
+        "latency_p90": 0.5055,
+        "latency_p95": 0.6232,
+        "latency_p99": 0.8178,
+        "error_types": {},
+        "max_active_threads": 85
+      },
+      "errors": []
+    },
+    {
+      "concurrency": 300,
+      "count": 1000,
+      "metrics": {
+        "total_requests": 1000,
+        "success_count": 1000,
+        "fail_count": 0,
+        "success_rate": 100.0,
+        "error_rate": 0.0,
+        "duration_seconds": 6.85,
+        "throughput_tps": 146.0,
+        "latency_min": 0.0571,
+        "latency_max": 1.1438,
+        "latency_avg": 0.2986,
+        "latency_median": 0.2578,
+        "latency_stdev": 0.1603,
+        "latency_p50": 0.2578,
+        "latency_p75": 0.3717,
+        "latency_p90": 0.5139,
+        "latency_p95": 0.6217,
+        "latency_p99": 0.8229,
+        "error_types": {},
+        "max_active_threads": 85
+      },
+      "errors": []
+    },
+    {
+      "concurrency": 500,
+      "count": 1000,
+      "metrics": {
+        "total_requests": 1000,
+        "success_count": 1000,
+        "fail_count": 0,
+        "success_rate": 100.0,
+        "error_rate": 0.0,
+        "duration_seconds": 7.56,
+        "throughput_tps": 132.34,
+        "latency_min": 0.0617,
+        "latency_max": 1.7552,
+        "latency_avg": 0.3474,
+        "latency_median": 0.3153,
+        "latency_stdev": 0.177,
+        "latency_p50": 0.3153,
+        "latency_p75": 0.4232,
+        "latency_p90": 0.5802,
+        "latency_p95": 0.6829,
+        "latency_p99": 0.8778,
+        "error_types": {},
+        "max_active_threads": 93
+      },
+      "errors": []
+    },
+    {
+      "concurrency": 800,
+      "count": 1000,
+      "metrics": {
+        "total_requests": 1000,
+        "success_count": 1000,
+        "fail_count": 0,
+        "success_rate": 100.0,
+        "error_rate": 0.0,
+        "duration_seconds": 7.03,
+        "throughput_tps": 142.29,
+        "latency_min": 0.0519,
+        "latency_max": 1.0508,
+        "latency_avg": 0.3175,
+        "latency_median": 0.2933,
+        "latency_stdev": 0.1589,
+        "latency_p50": 0.2933,
+        "latency_p75": 0.3974,
+        "latency_p90": 0.524,
+        "latency_p95": 0.6248,
+        "latency_p99": 0.8136,
+        "error_types": {},
+        "max_active_threads": 87
+      },
+      "errors": []
+    }
+  ]
+}
